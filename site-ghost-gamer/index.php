@@ -176,8 +176,8 @@ $totalJogos = count($jogos);
                 </div>
 
                 <a id="ghostAppDownloadHome"
-                    href="../XAMP/baixarLauncher.php"
-                    download="GhostGamer Launcher Setup 1.0.0.exe">
+                    href="https://github.com/gustav2308/GhostGamer/releases/latest/download/GhostGamer-Launcher-Setup.exe"
+                    download="GhostGamer-Launcher-Setup.exe">
 
                     <svg aria-hidden="true" width="20" height="20"
                         viewBox="0 0 24 24" fill="none"
